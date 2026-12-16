@@ -3,16 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vinoth D — Aerospace Engineer |  Combustion Research</title>
-<meta name="description" content="Portfolio of Vinoth D — Aerospace Engineer specializing in  combustion diagnostics, and alternative fuel research,cfd simulations.">
+<title>Vinoth D — Aerospace Engineer | Combustion Research</title>
+<meta name="description" content="Portfolio of Vinoth D, aerospace engineer working on combustion diagnostics, high-speed flows and alternative fuels.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 
 <style>
  /* ===== MY COLOURS (edit these) ===== */
- /* show the full picture instead of cropping it */
-.project-card .thumb { height: 260px; background: #ffffff; }
-.project-card .thumb img { object-fit: contain; }
 :root {
     --swatch1: #062D49;
     --swatch2: #094873;
@@ -115,14 +112,15 @@
   .timeline-item .where { color: var(--gold); font-size: 0.9rem; margin: 0 0 10px; }
   .timeline-item ul.desc { margin: 0; padding-left: 18px; font-size: 0.92rem; color: var(--ink-soft); }
 
-  /* ---------- PROJECTS & IMAGES (The Fix) ---------- */
-  .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+  /* ---------- PROJECTS & IMAGES ---------- */
+  .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 30px; }
   .project-card { background: var(--bg-panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; transition: transform .3s ease; }
   .project-card:hover { transform: translateY(-6px); box-shadow: 0 20px 40px -20px rgba(36,27,47,0.35); }
-  
-  /* Fix: No aspect-ratio, just fixed height and object-fit */
-  .project-card .thumb { height: 200px; background: var(--swatch3); border-bottom: 1px solid var(--line); overflow: hidden; }
-  .project-card .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  /* show the full picture instead of cropping it */
+  .project-card .thumb { height: 260px; background: #ffffff; border-bottom: 1px solid var(--line); overflow: hidden; display: flex; }
+  .project-card .thumb a { flex: 1; min-width: 0; height: 100%; }
+  .project-card .thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
 
   .project-body { padding: 22px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
   .chips { display: flex; gap: 7px; flex-wrap: wrap; }
@@ -132,10 +130,10 @@
 
   /* ---------- CONTACT FORM ---------- */
   .contact-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 50px; align-items: start; }
-  .contact-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 16px; }
+  .contact-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 16px; overflow-wrap: anywhere; }
   .contact-list a { font-family: var(--mono); font-size: 0.98rem; }
   .contact-list .label { display: block; font-family: var(--body); font-size: 0.75rem; color: var(--ink-soft); margin-bottom: 2px; }
-  
+
   .contact-form { margin-top: 40px; display: flex; flex-direction: column; gap: 16px; background: var(--bg-panel); padding: 32px; border-radius: 8px; border: 1px solid var(--line); }
   .form-group-container { display: flex; flex-direction: column; gap: 16px; }
   .form-group { display: flex; flex-direction: column; gap: 6px; }
@@ -146,13 +144,16 @@
   .form-submit { align-self: flex-start; cursor: pointer; margin-top: 8px; }
   #form-status { font-family: var(--mono); font-size: 0.85rem; margin-top: 8px; }
 
-  footer { padding: 30px 0 52px; font-family: var(--mono); font-size: 0.78rem; color: var(--ink-soft); text-align: center; border-top: 1px solid var(--line); }
+  footer { padding: 30px 24px 52px; font-family: var(--mono); font-size: 0.78rem; color: var(--ink-soft); text-align: center; border-top: 1px solid var(--line); }
 
-  @media (max-width: 720px) { 
-    .hero { grid-template-columns: 1fr; text-align: center; } 
+  @media (max-width: 720px) {
+    .hero { grid-template-columns: 1fr; text-align: center; }
     .hero-photo { justify-self: center; }
-    .contact-grid { grid-template-columns: 1fr; } 
-    .timeline-item { grid-template-columns: 100px 1px 1fr; } 
+    .hero .cta-row { justify-content: center; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .timeline-item { grid-template-columns: 90px 1px 1fr; gap: 16px; }
+    .nav-inner { flex-direction: column; gap: 8px; padding: 12px 16px; }
+    .nav-links { gap: 16px; justify-content: center; }
   }
 </style>
 </head>
@@ -181,10 +182,11 @@
     <div>
       <div class="eyebrow-pill"><span class="dot"></span> Open to opportunities · Tamil Nadu, India 🇮🇳</div>
       <h1>Vinoth <span class="accent">D</span></h1>
-      <p class="role">Aerospace Engineer — Combustion Diagnostics, CFD & Alternative Fuel Research. Currently researching flame stability and laser-based diagnostics for next-generation aero-engines at IIT Madras.</p>
+      <p class="role">Aerospace Engineer — Combustion, Optical Diagnostics &amp; Alternative Fuels. Currently researching flame stability and laser-based diagnostics for aero-engine applications at IIT Madras.</p>
       <div class="cta-row">
         <a class="btn primary" href="#contact">Get in touch →</a>
         <a class="btn" href="#projects">View work</a>
+        <a class="btn" href="Vinoth_D_CV.pdf" target="_blank" rel="noopener">View resume</a>
       </div>
     </div>
     <div class="hero-photo"><img src="vinoth.png" alt="Vinoth D"></div>
@@ -195,16 +197,16 @@
     <div class="section-head"><span class="eyebrow">01 — Profile</span><h2>About</h2></div>
     <p class="about-lead">
       I'm an Aeronautical Engineer (BE, Rajalakshmi College of Engineering, Anna University) currently working as a
-      Research Engineer Associate at IIT Madras' National Centre for Combustion R&D (NCCRD), where I study flame
+      Research Associate at IIT Madras' National Centre for Combustion R&amp;D (NCCRD), where I study flame
       structure, combustion stability, and fuel flexibility for gas turbine and aero-engine applications. My work
-      spans CFD simulation, optical diagnostics (OH-PLIF, PDPA, spray imaging), and data-driven analysis using Python —
+      spans optical diagnostics (PLIF, chemiluminescence, schlieren, PDPA, spray imaging) and data-driven analysis using Python,
       with a growing focus on hydrogen, ammonia, and methane as low-emission propulsion fuels.
     </p>
     <div class="achievement" style="margin-top:32px; display:flex; gap:18px; background:var(--bg-panel); border:1px solid var(--line); border-radius:8px; padding:22px 24px;">
       <span style="font-size:1.6rem; line-height:1;">🏆</span>
       <div>
-        <h3 style="margin:0 0 4px; font-family:var(--display); font-size:1.05rem; font-weight:600;">Best Paper Award</h3>
-        <p style="margin:0; font-size:0.92rem; color:var(--ink-soft);">For the research paper <em>"Influence of 'A' Notch on Jet Decay Characteristics"</em> — presented at a national research conference, recognizing original work on notch geometries and jet flow behaviour.</p>
+        <h3 style="margin:0 0 4px; font-family:var(--display); font-size:1.05rem; font-weight:600;">Third Prize, Best Paper Presentation</h3>
+        <p style="margin:0; font-size:0.92rem; color:var(--ink-soft);">For <em>"Influence of 'A' Notch on Jet Decay Characteristics"</em> at the 2nd National Conference on Progresses and Challenges in Aerospace Engineering (NCPCAE'25), Rajalakshmi Engineering College, Chennai, April 2025.</p>
       </div>
     </div>
   </section>
@@ -214,15 +216,9 @@
     <div class="section-head"><span class="eyebrow">02 — Capabilities</span><h2>Skills &amp; Focus Areas</h2></div>
     <div class="skill-groups">
       <div class="skill-group">
-        <span class="group-title">CFD &amp; Simulation</span>
-        <div class="skill-tags">
-          <span class="skill-tag">CFD Analysis</span><span class="skill-tag">ANSYS Fluent</span><span class="skill-tag">ANSYS CFX</span><span class="skill-tag">OpenFOAM</span><span class="skill-tag">CATIA V5</span><span class="skill-tag">MATLAB</span>
-        </div>
-      </div>
-      <div class="skill-group">
         <span class="group-title">Combustion &amp; Optical Diagnostics</span>
         <div class="skill-tags">
-          <span class="skill-tag">Combustion Dynamics</span><span class="skill-tag">OH-PLIF</span><span class="skill-tag">Spray Diagnostics</span><span class="skill-tag">PDPA</span><span class="skill-tag">Flame–Shock Interaction</span>
+          <span class="skill-tag">Combustion Dynamics</span><span class="skill-tag">OH-PLIF</span><span class="skill-tag">OH*/CH* Chemiluminescence</span><span class="skill-tag">Schlieren Imaging</span><span class="skill-tag">Long-Distance Microscopy</span><span class="skill-tag">Spray Diagnostics</span><span class="skill-tag">PDPA</span><span class="skill-tag">Flame–Shock Interaction</span>
         </div>
       </div>
       <div class="skill-group">
@@ -234,7 +230,13 @@
       <div class="skill-group">
         <span class="group-title">Programming &amp; Data</span>
         <div class="skill-tags">
-          <span class="skill-tag">Python</span><span class="skill-tag">pandas</span><span class="skill-tag">matplotlib</span><span class="skill-tag">scikit-learn</span><span class="skill-tag">Selenium</span>
+          <span class="skill-tag">Python</span><span class="skill-tag">pandas</span><span class="skill-tag">matplotlib</span><span class="skill-tag">seaborn</span><span class="skill-tag">scikit-learn</span><span class="skill-tag">MATLAB</span><span class="skill-tag">Image Processing</span><span class="skill-tag">Data Acquisition</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <span class="group-title">Simulation &amp; Design</span>
+        <div class="skill-tags">
+          <span class="skill-tag">ANSYS Fluent</span><span class="skill-tag">ANSYS CFX</span><span class="skill-tag">OpenFOAM (basic)</span><span class="skill-tag">CATIA V5</span><span class="skill-tag">PLC Control</span>
         </div>
       </div>
     </div>
@@ -248,12 +250,14 @@
         <div class="when">Jan 2026 — Current</div>
         <div class="rail"></div>
         <div>
-          <h3>Research Associate — Research Fellow</h3>
+          <h3>Research Associate</h3>
           <p class="where">IIT Madras (NCCRD) · Chennai, India</p>
           <ul class="desc">
-            <li>Advanced laser diagnostics — OH-PLIF for flame structure analysis</li>
-            <li>Hydrogen and CNG combustion — high-speed IOE rig testing and analysis</li>
-            <li>Gas turbine combustion dynamics — flame stability studies</li>
+            <li>Experiments on a high-pressure combustor rig with hydrogen, CNG and methane to study flame behaviour and stability</li>
+            <li>PLIF and OH*/CH* chemiluminescence imaging of flame structure and reaction zones</li>
+            <li>Spray and liquid-jet breakup studies using long-distance microscopy and schlieren imaging</li>
+            <li>Wind-tunnel experiments on liquid injection into supersonic crossflow</li>
+            <li>Data acquisition for pressure, flow, high-speed imaging and optical diagnostics</li>
           </ul>
         </div>
       </div>
@@ -299,34 +303,29 @@
     <div class="projects-grid">
 
       <article class="project-card">
-        <div class="thumb"><img src="nozzle.png" alt="Nozzle expansion"></div>
+        <div class="thumb"><a href="nozzle.png" target="_blank" rel="noopener"><img src="nozzle.png" alt="Nozzle expansion"></a></div>
         <div class="project-body">
-          <div class="chips"><span class="chip">CFD</span><span class="chip">AI</span></div>
+          <div class="chips"><span class="chip">Imaging</span><span class="chip">Machine Learning</span></div>
           <h3>Nozzle Expansion AI Predictions</h3>
           <p class="desc">Investigated nozzle expansion characteristics using image-based diagnostics and machine learning predictions.</p>
         </div>
       </article>
 
       <article class="project-card">
-      <div class="thumb"><a href="oh-region-2.png" target="_blank"><img src="oh-region-2.png" alt="OH-Region 2"></a></div>
-          <div class="chips"><span class="chip">OH-PLIF</span><span class="chip">Diagnostics</span></div>
-          <h3>OH-Region (2)</h3>
-          <p class="desc">High-speed imaging and OH-PLIF diagnostics to map the flame structure and OH radical distribution.</p>
+        <div class="thumb">
+          <a href="oh-region-2.png" target="_blank" rel="noopener"><img src="oh-region-2.png" alt="OH-PLIF flame image 1"></a>
+          <a href="oh-region-3.png" target="_blank" rel="noopener"><img src="oh-region-3.png" alt="OH-PLIF flame image 2"></a>
         </div>
-      </article>
-
-      <article class="project-card">
-       <div class="thumb"><img src="oh-region-3.png" alt="OH-Region 3"></div>
-          <div class="project-body">
+        <div class="project-body">
           <div class="chips"><span class="chip">OH-PLIF</span><span class="chip">Signal Processing</span></div>
-          <h3>OH-Region (3)</h3>
-          <p class="desc">Extended analysis of OH radical regions, studying flame stability limits and combustion dynamics.</p>
+          <h3>OH-PLIF Flame Structure Diagnostics</h3>
+          <p class="desc">High-speed imaging and OH-PLIF to map flame structure and OH radical distribution, and to study flame stability limits and combustion dynamics.</p>
         </div>
       </article>
 
       <article class="project-card">
-        <div class="thumb"><img src="shock-flame.png" alt="Shock-Flame Interactions"></div>
-           <div class="project-body">
+        <div class="thumb"><a href="shock-flame.png" target="_blank" rel="noopener"><img src="shock-flame.png" alt="Shock-flame interaction"></a></div>
+        <div class="project-body">
           <div class="chips"><span class="chip">Combustion</span><span class="chip">Shock Dynamics</span></div>
           <h3>Shock-Flame Interactions</h3>
           <p class="desc">Experimental investigation of the complex interactions between shock waves and flame fronts.</p>
@@ -334,8 +333,8 @@
       </article>
 
       <article class="project-card">
-        <div class="thumb"><img src="dynamics-sensor.png" alt="Dynamics Sensor"></div>
-           <div class="project-body">
+        <div class="thumb"><a href="dynamics-sensor.png" target="_blank" rel="noopener"><img src="dynamics-sensor.png" alt="Dynamic sensor measurements"></a></div>
+        <div class="project-body">
           <div class="chips"><span class="chip">Sensors</span><span class="chip">Data Analysis</span></div>
           <h3>Dynamics Sensor Measurements</h3>
           <p class="desc">Acquisition and analysis of dynamic pressure and sensor measurements to characterize combustion instability.</p>
@@ -352,16 +351,15 @@
       <p class="about-lead" style="margin-bottom:0;">Open to research collaborations and full-time opportunities in aerospace and propulsion.</p>
       <ul class="contact-list">
         <li><span class="label">Email</span><a href="mailto:vinothaero.eng@gmail.com">vinothaero.eng@gmail.com</a></li>
-        <li><span class="label">Phone / WhatsApp</span><a href="tel:+916379719686">+91 63797 19686</a></li>
-        <li><span class="label">LinkedIn</span><a href="https://linkedin.com/in/vinoth-d-2b4927248" target="_blank">linkedin.com/in/vinoth-d-2b4927248</a></li>
-        <li><span class="label">GitHub</span><a href="https://github.com/cfdwithvinoth" target="_blank">github.com/cfdwithvinoth</a></li>
-        <li><span class="label">Location</span>Kallagam 621653, Tiruchirapalli, Tamil Nadu, India</li>
+        <li><span class="label">LinkedIn</span><a href="https://linkedin.com/in/vinoth-d-2b4927248" target="_blank" rel="noopener">linkedin.com/in/vinoth-d-2b4927248</a></li>
+        <!-- If you change your GitHub username, update both places in the next line -->
+        <li><span class="label">GitHub</span><a href="https://github.com/cfdwithvinoth" target="_blank" rel="noopener">github.com/cfdwithvinoth</a></li>
+        <li><span class="label">Location</span>Chennai, India</li>
       </ul>
     </div>
 
     <!-- FORM -->
     <form id="enquiry-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
-      <!-- REPLACE WITH YOUR WEB3FORMS KEY -->
       <input type="hidden" name="access_key" value="5d0c13ab-80ea-4b64-a792-b724af6d9d43" />
       <input type="hidden" name="subject" value="New enquiry from portfolio site" />
       <input type="hidden" name="from_name" value="Vinoth Portfolio" />
@@ -383,14 +381,14 @@
       </div>
 
       <button class="form-submit btn primary" type="submit">Send Message →</button>
-      <p id="form-status"></p>
+      <p id="form-status" role="status"></p>
     </form>
   </section>
 
 </main>
 
 <footer>
-  நன்றி -Thanks For Visiting · © 2026 Vinoth D — built with plain HTML &amp; hosted on GitHub Pages
+  நன்றி - Thanks For Visiting · © 2026 Vinoth D — built with plain HTML &amp; hosted on GitHub Pages
 </footer>
 
 <script>
@@ -411,20 +409,20 @@
         const json = await res.json();
         if (json.success) {
           status.textContent = '✅ Thanks! Your message has been sent.';
-          status.style.color = '#062D49;';
+          status.style.color = '#062D49';
           form.reset();
         } else {
           status.textContent = '❌ Error. Please email directly.';
           status.style.color = '#dc2626';
         }
       } catch (err) {
-        status.textContent = '❌ Network error.';
+        status.textContent = '❌ Network error. Please email directly.';
         status.style.color = '#dc2626';
       }
     });
   }
 </script>
-  <script data-goatcounter="https://cfdwithvinoth.goatcounter.com/count"
+<script data-goatcounter="https://cfdwithvinoth.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
